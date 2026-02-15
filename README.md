@@ -2,23 +2,23 @@
 
 A Retrieval-Augmented Generation (RAG) system that answers user questions by retrieving relevant information from external knowledge sources and augmenting LLM responses.
 
-## 🚀 Features
-✔ Document ingestion (PDF, TXT)  
-✔ Intelligent text chunking  
-✔ OpenAI embeddings  
-✔ Chroma vector database  
-✔ Similarity search  
-✔ Source-grounded answers  
-✔ Reduced hallucinations  
+##  Features
+ Document ingestion (PDF, TXT)  
+ Intelligent text chunking  
+ OpenAI embeddings  
+ Chroma vector database  
+ Similarity search  
+ Source-grounded answers  
+ Reduced hallucinations  
 
-## 🧠 Architecture
+##  Architecture
 Documents → Chunk → Embed → Store  
 Query → Retrieve → LLM → Answer
 
-## 🛠 Tech Stack
+##  Tech Stack
 Python, LangChain, OpenAI, ChromaDB
 
-## 📥 Setup
+##  Setup
 
 ```bash
 pip install -r requirements.txt
